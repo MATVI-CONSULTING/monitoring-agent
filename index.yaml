@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   matvi-monitoring-agent:
   - apiVersion: v2
+    appVersion: 1.16.1
+    created: "2026-12-14T10:44:22.641933085Z"
+    description: Matvi Monitoring agent Helm chart for Kubernetes
+    digest: 1e1655bfa599fffc662ad0b97ad776fd19def21311c6c69fbd81135fc24714ac
+    name: matvi-monitoring-agent
+    type: application
+    urls:
+    - matvi-monitoring-agent-1.1.2.tgz
+    version: 1.1.2
+  - apiVersion: v2
     appVersion: 1.16.0
     created: "2026-11-19T17:07:09.735647137Z"
     description: Matvi Monitoring agent Helm chart for Kubernetes
@@ -421,4 +431,4 @@ entries:
     urls:
     - matvi-monitoring-agent-0.1.5.tgz
     version: 0.1.5
-generated: "2026-11-19T17:07:09.734223258Z"
+generated: "2026-12-14T10:44:22.641150359Z"
